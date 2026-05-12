@@ -1,0 +1,42 @@
+body {
+  background-color: rgb(177, 255, 219);
+  }
+  
+  .cards{
+    background-color: rgb(0, 133, 40);
+    width: 500px;
+    height: 600px;
+    border-radius: 5px;
+  }
+  .box2 {
+  display: flex;
+  gap: 100px;
+  width: 100px;
+  height: 50px;
+  padding: 6px;
+}
+
+h1 {
+  color: rgb(36, 116, 5);
+  text-align: center;
+}
+p {
+  font-family: verdana;
+  font-size: 20px;
+  text-align: center;
+}
+real {
+    text-align: center;
+}
+button {
+    box-sizing: border-box;
+    width: 100px;
+    height: 30px;
+    top: 50px;
+}
+h2 {
+    text-align: center;
+}
+
+
+
